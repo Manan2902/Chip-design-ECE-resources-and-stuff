@@ -92,6 +92,9 @@
 | Ignytion.io – Software-Driven Silicon Design | https://ignytion.io/ |
 | BlueGarden – Managed FPGA & ASIC Design Environment | https://www.symbioticeda.com/bluegarden-design-environment |
 | IC Design Studio – Open-Source Desktop IC Design Environment | https://github.com/jonahsaunders/IC-Design-Studio |
+| EEENHub VLSI Studio – Browser-Based CMOS IC Design Environment | https://eeenhub.com/vlsi/ |
+| EEENHub Open Labs – Open Educational VLSI, EM & FEM Labs (GitHub) | https://github.com/baykalsarioglu/eeenhub-open-labs |
+| LanEx – Browser IDE for LibreLane RTL-to-GDS Flow | https://github.com/lanex-eda/lanex |
 
 
 ### Synthesis & Place-and-Route
@@ -147,6 +150,7 @@
 | ProtoFlow – AI-Powered PCB Design | https://www.protoflow.ai/ |
 | Circuit Figure Generator (cirfig_gen) | https://github.com/KwantaeKim/cirfig_gen |
 | TraceMaker | https://github.com/DingoOz/TraceMaker |
+| KiCad EM-FDTD – Real-Time 3D Electromagnetic Simulator Plugin | https://github.com/zrecore/kicad-em-fdtd |
 
 
 ### EDA Wikis & Overviews
@@ -364,6 +368,7 @@
 | EE 105: Microelectronic Devices | https://inst.eecs.berkeley.edu/~ee105/ |
 | UCB-BAR Gemmini | https://github.com/ucb-bar/gemmini |
 | UCB Chipyard Lab Tutorial | https://ucb-ee290c.github.io/tutorials/chipyard/chipyard-lab/ |
+| CS 162 – Operating Systems & System Programming (Fall 2026) | https://cs162.org/ |
 
 ### University of Michigan
 | Name | URL |
@@ -408,6 +413,7 @@
 | Stanford STORM Genie | https://storm.genie.stanford.edu/ |
 | CS149 – Parallel Computing | https://gfxcourses.stanford.edu/cs149/fall25 |
 | CS149 – Parallel Computing | https://gfxcourses.stanford.edu/cs149/fall25/lecture/gpuarch/ |
+| CS329Z – Engineering AI Agents (Fall 2026) | https://cs329z.stanford.edu/ |
 
 
 ### Carnegie Mellon University
@@ -448,6 +454,7 @@
 | ECE 408 – Applied Parallel Programming | https://courses.grainger.illinois.edu/ece408/su2026/ |
 | CIS 565 – GPU Programming and Architecture | https://cis565-fall-2017.github.io/ |
 | Embedded Systems – Shape the World (Valvano & Yerraballi) | https://users.ece.utexas.edu/~valvano/Volume1/E-Book/ |
+| EE 105 – Introduction to Electrical Engineering: Building Intelligent Hardware (USC) | https://khan.usc.edu/introduction-to-electrical-engineering/ |
 
 ---
 
@@ -565,6 +572,7 @@
 | uiCA – x86 Basic-Block Throughput Simulator | https://uica.uops.info/ |
 | Algorithm Visualizer | https://algorithm-visualizer.org/ |
 | softFPGA – Browser-Based FPGA Emulator & Development Environment | https://senolgulgonul.github.io/softfpga/ |
+| Edge ChipLab – Semiconductor Design Learning Suite (TCAD, Verilog, RISC-V & AI System Analysis) | https://semiconductorschool.co.kr/ |
 
 
 ---
@@ -601,6 +609,7 @@
 | Open Quantum Design (GitHub Org) | https://github.com/OpenQuantumDesign |
 | ttSky – CRYPTOGRAPHY DESTROYER OMEGA INFINITY | https://github.com/PolloXDDD/ttsky-CRYPTOGRAPHY-DESTROYER-OMEGA-INFINITY |
 | Semicon Labs – VLSI Cloud Labs | https://www.semiconlabs.com/ |
+| Building a Custom Turing Machine CPU on Silicon with Tiny Tapeout (ZEP Engineering, Japanese) | https://www.zep.co.jp/magazine/turing_machine/ |
 
 
 ---
@@ -756,6 +765,7 @@
 | xv6 – A Simple Unix-Like Teaching Operating System (MIT) | https://mit-pdos.github.io/xv6-riscv-book/ |
 | Making an Open Chip Design Reproducible (Hamza Boukabache) | https://www.linkedin.com/pulse/making-open-chip-design-reproducible-hamza-boukabache-phd-gjz2e/ |
 | Design Your Own SRAM Like It's 1969 (Compute Junkie) | https://computejunkie.substack.com/p/design-your-own-sram-like-its-1969 |
+| Intel MCS-51 Microcontroller Family User's Manual (February 1994) | https://bitsavers.trailing-edge.com/components/intel/8051/MCS-51_Users_Manual_Feb94.pdf |
 
 ---
 
